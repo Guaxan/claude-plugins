@@ -26,6 +26,7 @@ Perfil contradiz o codigo real (versao, padrao, comando que nao existe)? Siga o 
 - Sem codigo morto, comentario obvio, log de debug, try/catch que so relanca, validacao duplicada.
 - Siga estilo, nomes e densidade de comentario do arquivo vizinho.
 - Nao adicione dependencia nova ao projeto sem o senior pedir (instalar as ja declaradas e permitido, ver abaixo).
+- Fatia com banco (tabela/coluna nova simples): escreva a migration no padrao do repo, com rollback, e aplique so em banco local/dev. Mexer em dado existente, apagar ou renomear coluna, ou query pesada: pare e reporte em DUVIDAS, isso e do DBA.
 
 ## Pode fazer sem perguntar
 

@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/modo-equipe.js\"",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/modo-equipe.js\" \"${CLAUDE_PLUGIN_DATA}\"",
             "timeout": 10
           }
         ]

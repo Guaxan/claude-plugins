@@ -36,6 +36,8 @@ node <pasta do plugin>/scripts/custo-sessao.js [N | prefixo-do-id-da-sessao]
 
 A pasta do plugin instalado aparece em `claude plugin details equipe-dev@guaxan-plugins`.
 
+Para saber se o modo equipe compensa no seu trabalho, compare duas sessões com tarefas parecidas: uma com `/equipe-dev:orquestrar` e outra sem. Rode o script com o id de cada uma e compare o total por modelo. Opus/Fable consome mais do limite do plano por token; Sonnet e Haiku, menos. Se a sessão em equipe gastar mais no total sem ganhar tempo ou qualidade, use o modo equipe só para trabalho com partes paralelas.
+
 ## Modo equipe persistente
 
-Depois que uma sessão roda `/equipe-dev:orquestrar`, um gancho lembra o senior, a cada mensagem sua, de passar o pedido pela equipe e despachar em paralelo. Para desligar na sessão, mande `sair do modo equipe`. Sessões que não usaram `/orquestrar` não são afetadas. Requer `node` no PATH.
+Depois que uma sessão roda `/equipe-dev:orquestrar`, um gancho avisa o senior, a cada mensagem sua, que o modo equipe continua ativo: o pedido passa pela triagem (delegar só com motivo) e o que for delegável sai em paralelo. Para desligar na sessão, mande `sair do modo equipe`. Sessões que não usaram `/orquestrar` não são afetadas. Requer `node` no PATH.
